@@ -1,5 +1,4 @@
-# fundamentoscriptografia
-Fundamentos de la criptografia
+# Fundamentos de la criptografia
 
 Fundamentos de la Criptografía
 La Criptografía (del griego kryptós, 'oculto', y graphein, 'escribir') es la disciplina que se ocupa de las técnicas de cifrado o codificado destinadas a alterar las representaciones lingüísticas de los mensajes con el fin de proteger su confidencialidad, integridad y autenticidad.
